@@ -1,0 +1,40 @@
+Red Deth Reverb - where the artwork came from
+=============================================
+
+Four source images, all Eric's (Corpsesoniq), generated with Google Gemini. Google's terms
+state it claims no ownership of generated content and permit commercial use, so these ship
+under this project's MIT licence. Note that Google may generate similar images for others,
+so none of this is exclusive - which costs nothing here, since MIT grants everyone copying
+rights anyway. Gemini output also carries an invisible SynthID watermark.
+
+plate.png
+    The 1280x628 panel, which is exactly the MPC's screen, so nothing is scaled. It reworks
+    Katsushika Hokusai's "The Great Wave off Kanagawa" - published around 1831 and in the
+    public domain worldwide, so adapting it is free of any restriction.
+
+    Modified by skin-src/make_skin.py at build time rather than in the file: the knob and
+    soft-key captions are drawn on, each over its own translucent pill, because the artwork
+    behind them runs from pale sky through dark wave to bone and no single text colour
+    survives all three.
+
+knob.png
+    One 128x128 knob with its pointer already at the rest position. The film strip is this
+    image rotated clockwise across its 280-degree sweep: a real knob's whole body turns and
+    only the lighting stays put, so rotating everything is correct. The surround is
+    transparent, so nothing clips at the corners.
+
+button_on.png / button_off.png
+    The two rocker states, 84x64, used at native size. Stacked into a two-frame strip with
+    OFF first, matching the parameter's 0.
+
+Everything inside the OLED - the sixteen decay bars, the grit dots, the playhead and its
+rail - is drawn from scratch by make_skin.py, as are the STEPS and SET page backgrounds.
+
+The display's colour is one constant, OLED_INK at the top of make_skin.py. It is CYAN here,
+deliberately cutting against the plate's red rather than matching it; set it to BLOOD and
+rebuild for a panel that matches the wave.
+
+No font is shipped. The firmware loads none: the captions are pixels baked into the plate at
+build time, rendered with DejaVu Sans Bold on the build machine.
+
+No third-party code is in this project at all - see LICENSE.

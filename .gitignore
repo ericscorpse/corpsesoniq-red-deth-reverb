@@ -1,0 +1,8 @@
+build/
+dist/
+__pycache__/
+*.pyc
+*.bak
+
+# Release zips are attached to GitHub releases, never committed here.
+*.zip

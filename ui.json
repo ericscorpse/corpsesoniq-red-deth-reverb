@@ -1,0 +1,12 @@
+{
+  "pages": [
+    { "name": "DETH",  "controls": ["Mix", "Size", "Rate", "Spread"] },
+    { "name": "GRIT",  "controls": ["Drive", "Tone", "Grit", "Output"] },
+    { "name": "SEQ",   "controls": ["Run", "Length", "Bands", "Freeze"] },
+    { "name": "STEP1", "controls": ["Step 1", "Step 2", "Step 3", "Step 4"] },
+    { "name": "STEP2", "controls": ["Step 5", "Step 6", "Step 7", "Step 8"] },
+    { "name": "STEP3", "controls": ["Step 9", "Step 10", "Step 11", "Step 12"] },
+    { "name": "STEP4", "controls": ["Step 13", "Step 14", "Step 15", "Step 16"] }
+  ],
+  "style": { "background": "ff14100f", "accent": "ffa8201c", "text": "ffe8ddc8", "muted": "ff6b5a52" }
+}

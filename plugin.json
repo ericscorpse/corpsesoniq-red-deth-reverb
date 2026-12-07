@@ -1,0 +1,17 @@
+{
+  "name": "Red Deth Reverb",
+  "manufacturer": "Corpsesoniq",
+  "version": "1.2.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Chc6",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/red-deth-reverb-arm32.so",
+  "file64": "VST/red-deth-reverb-arm64.so",
+  "description": "Red Deth Reverb: a gain / tone / mix effect for the MPC. Describe your plugin here.",
+  "author": "Corpsesoniq",
+  "url": "",
+  "license": "MIT"
+}
